@@ -222,18 +222,6 @@ All settings can be overridden via environment variables (see `.env.example`):
 | Report | Jinja2 · JSON · HTML |
 
 ---
-
-## IBM Watson / Granite Integration
-
-To use IBM's embedding models, update `EMBEDDING_MODEL` in `.env`:
-
-```env
-EMBEDDING_MODEL=ibm-granite/granite-embedding-278m-multilingual
-```
-
-For full IBM watsonx integration, replace the sentence-transformers calls
-in `modules/aligner.py` with the watsonx.ai embeddings API.
-
 ---
 
 ## License
